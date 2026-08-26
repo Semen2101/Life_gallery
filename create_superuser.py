@@ -8,7 +8,6 @@ from django.contrib.auth import get_user_model
 
 User = get_user_model()
 
-# Данные суперпользователя берём из переменных окружения
 username = os.environ.get('ADMIN_USERNAME', 'admin')
 email = os.environ.get('ADMIN_EMAIL', 'admin@example.com')
 password = os.environ.get('ADMIN_PASSWORD', 'admin123')
